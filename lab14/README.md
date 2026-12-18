@@ -174,7 +174,7 @@ constexpr inline T ipow (int N, T x){
 numerator x = 10 , y = 20;
 std::cout << "x " << x.getid () << " " << x.getval() << std::endl;
 std::cout << "y " << y.getid () << " " << y.getval() << std::endl;
-std::vector<numerator<int>> x = {5, 4, 3, 2, 1};
+std::vector<numerator<int>> v = {5, 4, 3, 2, 1};
 ```
 *Для инициализации статического поля count после объявления класса
 можно записать следующий код.*
